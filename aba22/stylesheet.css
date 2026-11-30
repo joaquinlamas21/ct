@@ -1,0 +1,13 @@
+@font-face {
+    font-family: 'Sudz';
+    src: url('Sudz-Regular.eot');
+    src: local('Sudz Regular'), local('Sudz-Regular'),
+        url('Sudz-Regular.eot?#iefix') format('embedded-opentype'),
+        url('Sudz-Regular.woff2') format('woff2'),
+        url('Sudz-Regular.woff') format('woff'),
+        url('Sudz-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

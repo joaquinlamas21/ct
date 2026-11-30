@@ -1,0 +1,83 @@
+
+@font-face {
+    font-family: 'Sudz';
+    src: url('Sudz-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+body {
+    margin: 0;
+    padding: 30px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    background-color: #fce4ec;
+    text-align: center;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cpath d='M110 88 Q113 104 132 110 Q113 116 110 132 Q107 116 88 110 Q107 104 110 88Z' fill='%23FFFFFF'/%3E%3C/svg%3E");
+    background-size: 100px 100px;
+    background-repeat: repeat;
+}
+    h1 {
+    margin-top: 10px;
+    margin-bottom: 0px;
+    text-align: center;
+    font-family:'Sudz', sans-serif;
+    font-size: 200px;
+    font-weight: normal;
+    color:transparent;
+    -webkit-text-stroke: 3px #d80a89;
+    paint-order: stroke fill;
+    letter-spacing: 30px;
+    text-align: center;
+}
+
+h2 {
+    color: #555;
+    margin-bottom: 40px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+
+.loqueseviene,
+.capturados,
+.talento {
+    display: inline-block;
+    vertical-align: top;
+    width: 28%;
+    margin: 1%;
+}
+
+.bloque {
+    background-color: white;
+    padding: 25px;
+    min-height: 180px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.bloque a {
+    color: #d63384;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.bloque a:hover {
+    color: #ff69b4;
+    text-decoration: underline;
+}
+
+.bloque p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+@media (max-width: 700px) {
+    .loqueseviene,
+    .capturados,
+    .talento {
+        display: block;
+        width: 90%;
+        margin: 15px auto;
+    }
+}

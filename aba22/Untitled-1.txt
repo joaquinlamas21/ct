@@ -1,0 +1,7 @@
+Mi pagina/
+│
+├── index.html
+├── estilocuatri.css
+│
+└── fonts/
+    └── c:\Users\leoch\OneDrive\aba\Sudz-Regular.woff2
